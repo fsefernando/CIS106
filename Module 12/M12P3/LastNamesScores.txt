@@ -1,0 +1,10 @@
+Bob, 89.67
+Bill, 79.32
+John, 92.99
+Doe, 85.56
+Smith, 95.48
+John, 88.45
+Garcia, 76.1
+Brown, 97.58
+Forest, 86.7
+Gump, 40.67
