@@ -1,0 +1,15 @@
+Quantity: 10
+Price: $10.00
+Discount Amount: $25.00
+Discounted Price: $75.00
+------------------------------
+Quantity: 10
+Price: $10.00
+Discount Amount: $25.00
+Discounted Price: $75.00
+------------------------------
+Quantity: 10
+Price: $10.00
+Discount Amount: $25.00
+Discounted Price: $75.00
+------------------------------
