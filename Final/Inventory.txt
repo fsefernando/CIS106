@@ -1,0 +1,30 @@
+Component Name: Metal Film Resistor
+Component Type: Resistor
+Quantity: 19
+Storage Location: A1
+------------------------------
+
+Component Name: Ceramic Disc Capacitor
+Component Type: Capacitor
+Quantity: 52
+Storage Location: A2
+------------------------------
+
+Component Name: RGB LED
+Component Type: LED
+Quantity: 24
+Storage Location: A2
+------------------------------
+
+Component Name: UV LED
+Component Type: LED
+Quantity: 62
+Storage Location: A2
+------------------------------
+
+Component Name: Carbon Film Resistor
+Component Type: Resistor
+Quantity: 19
+Storage Location: C1
+------------------------------
+

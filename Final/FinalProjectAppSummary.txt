@@ -1,0 +1,7 @@
+Electronics Parts Manager app
+
+Electronics Parts Manager Summary
+
+The Electronics Parts Manager is a Python program designed to help Electronics Technicians keep track of their components and inventory. Users can add components by entering the components Name, Type, Quantity, and Storage Location or Remove components by quantity or inputting All. The program also allows users to view their inventory, search for specific components, and update component Quantities by removing or adding.
+
+inventory information is automatically saved to a text file and is automatically updated whenever components are added or removed. The program also loads the previous saved inventory, allowing users to continue where they left off.
